@@ -1,4 +1,5 @@
 # Software Engineer 
-interested in 
-security ...
-AI ... 
+interested in  
+security  
+&  
+AI  

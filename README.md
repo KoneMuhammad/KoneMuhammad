@@ -1,5 +1,1 @@
-# Software Engineer 
-interested in  
-security  
-&  
-AI  
+# Computers guy 

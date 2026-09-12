@@ -1,1 +1,3 @@
-# Computers guy 
+# Software Engineer
+## Nyc
+### Pleasure to meet you

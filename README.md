@@ -1,3 +1,4 @@
 # Software Engineer
 ## Nyc
-### Pleasure to meet you
+-- Typescript, Java, 
+-- React,     Springboot
